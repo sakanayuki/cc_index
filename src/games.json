@@ -21,6 +21,7 @@
     { "id": "puddlerun", "name": "どろんこランナー", "emoji": "🥾", "url": "https://sakanayuki.github.io/cc_puddlerun/" },
     { "id": "aquarium", "name": "おさかな すいそう", "emoji": "🐠", "url": "https://sakanayuki.github.io/cc_aquarium/" },
     { "id": "orchestra-td", "name": "オーケストラのゲーム", "emoji": "🎻", "url": "https://sakanayuki.github.io/cc_orchestra_td/" },
-    { "id": "momotaro-td", "name": "おだんご まもって！", "emoji": "🍡", "url": "https://sakanayuki.github.io/cc_momotaro_td/" }
+    { "id": "momotaro-td", "name": "おだんご まもって！", "emoji": "🍡", "url": "https://sakanayuki.github.io/cc_momotaro_td/" },
+    { "id": "fishing-3d", "name": "おさかなレース", "emoji": "🐟", "url": "https://sakanayuki.github.io/cc_fishing_3d/" }
   ]
 }
