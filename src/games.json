@@ -23,6 +23,6 @@
     { "id": "orchestra-td", "name": "オーケストラのゲーム", "emoji": "🎻", "url": "https://sakanayuki.github.io/cc_orchestra_td/" },
     { "id": "momotaro-td", "name": "おだんご まもって！", "emoji": "🍡", "url": "https://sakanayuki.github.io/cc_momotaro_td/" },
     { "id": "fishing-3d", "name": "おさかなレース", "emoji": "🐟", "url": "https://sakanayuki.github.io/cc_fishing_3d/" },
-    { "id": "slide3d", "name": "すべりだい", "emoji": "🛝", "url": "https://sakanayuki.github.io/cc_slide3d/" }
+    { "id": "slide3d", "name": "すらいど", "emoji": "🐚", "url": "https://sakanayuki.github.io/cc_slide3d/" }
   ]
 }
