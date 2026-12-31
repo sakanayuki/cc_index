@@ -24,6 +24,7 @@
     { "id": "momotaro-td", "name": "おだんご まもって！", "emoji": "🍡", "url": "https://sakanayuki.github.io/cc_momotaro_td/" },
     { "id": "fishing-3d", "name": "おさかなレース", "emoji": "🐟", "url": "https://sakanayuki.github.io/cc_fishing_3d/" },
     { "id": "slide3d", "name": "すらいど", "emoji": "🐚", "url": "https://sakanayuki.github.io/cc_slide3d/" },
-    { "id": "tobidasu", "name": "なりきり とびだすえほん", "emoji": "📕", "url": "https://sakanayuki.github.io/cc_tobidasu/" }
+    { "id": "tobidasu", "name": "なりきり とびだすえほん", "emoji": "📕", "url": "https://sakanayuki.github.io/cc_tobidasu/" },
+    { "id": "sweets", "name": "パフェを つくろう！", "emoji": "🍨", "url": "https://sakanayuki.github.io/cc_sweets/" }
   ]
 }
